@@ -15,10 +15,10 @@
 ## Recruiting
 * 
 
-### User profiles
+## User profiles
 * 
 
-## Interview discussion guide
+## Conversation guide
 *
 
 ## Resources
