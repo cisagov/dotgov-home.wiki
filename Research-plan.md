@@ -1,6 +1,6 @@
 ## Activities
 
-* Content audit
+* [Content audit](https://docs.google.com/spreadsheets/d/1zkzOIfwvvGVbtFsDnxxO5fc-yJAXgeUeawaVsEaWWkg/edit#gid=0)
 * Sitemapping exercise
 * Landscape mapping exercise
 * Interviews with ~3 users
