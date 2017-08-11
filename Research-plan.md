@@ -1,8 +1,8 @@
 ## Activities and deliverables
 
-* [Content audit](https://docs.google.com/spreadsheets/d/1zkzOIfwvvGVbtFsDnxxO5fc-yJAXgeUeawaVsEaWWkg/edit#gid=0)
-* [Sitemap](https://drive.google.com/drive/u/0/folders/0Bzge-BBX8U09eVFnZWJXbFk5ODQ)
-* Landscape mapping exercise
+* [Content audit](https://docs.google.com/spreadsheets/d/1zkzOIfwvvGVbtFsDnxxO5fc-yJAXgeUeawaVsEaWWkg/edit#gid=0)🔒 
+* [Sitemap](https://drive.google.com/drive/u/0/folders/0Bzge-BBX8U09eVFnZWJXbFk5ODQ)🔒 
+* Domain mapping exercise
 * Interviews with ~3 users
 
 ## Learning goals
@@ -12,14 +12,8 @@
 * What are their various mental models?
 * Which of the existing forms are needed right now?
 
-## Recruiting
-* 
-
-## User profiles
-* 
-
-## Conversation guide
-*
+## Materials
+* [Conversation guide](https://docs.google.com/document/d/1TH9feSEBi3KXE2KtWHPnQYKksI8er5O0hFr1qWzovFQ/edit)🔒 
 
 ## Resources
 
