@@ -1,4 +1,4 @@
-Welcome! This wiki is home to the [DotGov](https://github.com/GSA/dotgov-home) programs’s design and planning documentation.
+Welcome! This wiki is home to design and planning documentation for the [dotgov.gov](https://github.com/GSA/dotgov-home) programs.
 
 ## Background
 
