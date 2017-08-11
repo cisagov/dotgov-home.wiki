@@ -1,7 +1,7 @@
-## Activities
+## Activities and deliverables
 
 * [Content audit](https://docs.google.com/spreadsheets/d/1zkzOIfwvvGVbtFsDnxxO5fc-yJAXgeUeawaVsEaWWkg/edit#gid=0)
-* Sitemapping exercise
+* [Sitemap](https://drive.google.com/drive/u/0/folders/0Bzge-BBX8U09eVFnZWJXbFk5ODQ)
 * Landscape mapping exercise
 * Interviews with ~3 users
 
