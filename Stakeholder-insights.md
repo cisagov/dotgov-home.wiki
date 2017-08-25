@@ -10,6 +10,8 @@ _Working draft of assumptions and insights about this project from our interview
 
 > “The biggest challenge will be preventing the backlash of folks uncomfortable with change. Be prepared to overcommunicate.”
 
+> “It’s the wild west, and there’s no guidance about when to get a domain—and there’s also not an easy way to make a simple, one-off site.”
+
 > “I’m not afraid of the proliferation of .gov domains. SEO will take care of the cream rising to the top.”
 
 ## Needs and expectations
