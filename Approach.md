@@ -8,6 +8,7 @@
 ## Phase 1
 
 * Clarify the registration process
+* Simplify language, reduce acronyms, and add more detail as needed
 * Interview state and local users
 * Test the prototype and new content
 * Ask OGP to review and approve the changes
