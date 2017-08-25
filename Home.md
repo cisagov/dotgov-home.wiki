@@ -8,4 +8,4 @@ You can see the rough prototype [here](https://federalist-proxy.app.cloud.gov/pr
 
 ## Approach
 
-Our initial goal is to give the site a solid foundation in code and content that the DotGov team can build on in the future. We are focused on making the content accessible, and working with OGP to review and approve any changes to it. Any user flows that require an account (including registering and managing domains) are out of scope right now. See the [[Approach]] page for more details.
+Our initial goal is to give the site a solid foundation in code and content that the Dotgov team can build on in the future. We are focused on making the content accessible, and working with OGP to review and approve any changes to it. Any user flows that require an account (including registering and managing domains) are out of scope right now. See the [[Approach]] page for more details.
