@@ -1,8 +1,10 @@
-Welcome! This wiki is home to design and planning documentation for the [dotgov.gov](https://github.com/GSA/dotgov-home) programs.
+Welcome! This wiki is home to design and planning documentation for the [dotgov.gov](https://github.com/GSA/dotgov-home) program.
 
 ## Background
 
 18F is partnering with OPP to redesign the [dotgov.gov](https://github.com/GSA/dotgov-home) site, which is home to the `.gov` domain registry.
+
+You can see the rough prototype [here](https://federalist-proxy.app.cloud.gov/preview/gsa/dotgov-home/site-updates/).
 
 ## Approach
 
