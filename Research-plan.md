@@ -2,7 +2,6 @@
 
 * [Content audit](https://docs.google.com/spreadsheets/d/1zkzOIfwvvGVbtFsDnxxO5fc-yJAXgeUeawaVsEaWWkg/edit#gid=0)🔒 
 * [Sitemap](https://drive.google.com/drive/u/0/folders/0Bzge-BBX8U09eVFnZWJXbFk5ODQ)🔒 
-* Domain mapping exercise
 * Interviews with users and stakeholders
 
 ## Learning goals
