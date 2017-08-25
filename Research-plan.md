@@ -13,7 +13,8 @@
 * Which of the existing forms and PDFs are needed right now?
 
 ## Materials
-* [Conversation guide](https://docs.google.com/document/d/1TH9feSEBi3KXE2KtWHPnQYKksI8er5O0hFr1qWzovFQ/edit)🔒 
+* [User conversation guide](https://docs.google.com/document/d/1TH9feSEBi3KXE2KtWHPnQYKksI8er5O0hFr1qWzovFQ/edit)🔒 
+* [Stakeholder conversation guide](https://docs.google.com/document/d/1l5huwKJJKtQaUmp9QpHTNojL1ooDMTCIJfheURyBpBc/edit)🔒 
 
 ## Resources
 
