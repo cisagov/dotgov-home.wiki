@@ -4,7 +4,7 @@ _Working draft of assumptions and insights about this project from our interview
 
 > “The site is 12 years old. It’s stale.”
 
-> “Only 3% of users know what `DNS` means.”
+> “Only 3% of users know what ‘DNS’ means.”
 
 > “What could have taken 3 minutes took a lot longer because [people] had to read so many things.”
 
