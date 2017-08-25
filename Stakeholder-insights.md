@@ -12,7 +12,12 @@ _Working draft of assumptions and insights about this project from our interview
 
 ## Expectations
 
-* Program managers are requesting domains, not technical people
+* The process should be easier for people than it is today. Program managers are requesting domains, not technical people.
+* 
+* 
 
 ## Potential outcomes
 
+* Make Dotgov.gov an entry point into other resources about making effective .gov websites
+* Help people meet web and policy standards from the start
+* 
