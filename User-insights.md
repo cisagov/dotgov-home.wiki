@@ -2,12 +2,19 @@ _Working draft of assumptions and insights about this project from our interview
 
 ## Key quotes
 
+> “It’s all an undocumented process... I don’t care if there’s 30 checkboxes to do, but it’s just not clear what to do.”
 
-## Needs
+> “I can’t point people to a very specific place. Some of the pages are very long. There’s no way to point someone to a specific question.”
 
+> “Make the process of getting a domain fast and quick and iterative. Show the flow. I have a job to be done, to get a domain and get it set up, and to navigate complexity of Verisign. I need a one-page documentation of all of the steps.”
 
-## Expectations
+## Needs and expectations
 
+* 
+* Make it easier to read and link to specific FAQ sections.
+* Give users more information in a WHOIS search (could include group email address to points of contact).
+* Make it easier to validate a domain for certificates.
 
-## Potential outcomes
+## Opportunities
 
+* 
