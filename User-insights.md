@@ -14,10 +14,10 @@ _Working draft of assumptions and insights about this project from our interview
 
 ## Needs and expectations
 
-* 
-* Make it easier to read and link to specific FAQ sections.
-* Give users more information in a WHOIS search (could include group email address to points of contact).
-* Make it easier to validate a domain for certificates.
+* Give users a clear outline or checklist for the registration process
+* Make it easier to read and link to specific FAQ sections
+* Give users more information in a WHOIS search (could include group email address to points of contact)
+* Make it easier to validate a domain for certificates
 
 ## Opportunities
 
