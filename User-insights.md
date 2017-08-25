@@ -8,6 +8,8 @@ _Working draft of assumptions and insights about this project from our interview
 
 > “Make the process of getting a domain fast and quick and iterative. Show the flow. I have a job to be done, to get a domain and get it set up, and to navigate complexity of Verisign. I need a one-page documentation of all of the steps.”
 
+> “I seriously just want step 1, step 2, step 3. I would expect policies and guidelines to be woven in. I wouldn’t want to have to go here and figure out when to care about that within those steps.”
+
 ## Needs and expectations
 
 * 
@@ -18,3 +20,4 @@ _Working draft of assumptions and insights about this project from our interview
 ## Opportunities
 
 * 
+* Consider doing some early validation of domains to reduce errors in the certificate process
