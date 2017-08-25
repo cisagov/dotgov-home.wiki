@@ -18,13 +18,13 @@ _Working draft of assumptions and insights about this project from our interview
 
 ## Needs and expectations
 
-* Most people requesting domains are not technical.
-* Make the site easy to use and easy to read.
-* Help users better understand the registration process.
-* Bring people along in the process with a clear roadmap and communication plan. Users do not want to be surprised with changes.
+* Most people requesting domains are not technical
+* Make the site easy to use and easy to read
+* Help users better understand the registration process
+* Bring people along in the process with a clear roadmap and communication plan. Users do not want to be surprised with changes
 
 ## Opportunities
 
-* Make Dotgov.gov an entry point into other resources about making effective .gov websites
+* Make Dotgov.gov an entry point into other TTS resources about making effective .gov websites
 * Help people meet web and policy standards from the start
 * Create a DNS redirect of nonexisting domains to other TTS resources
