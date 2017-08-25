@@ -6,19 +6,18 @@ _Working draft of assumptions and insights about this project from our interview
 
 > “Only 3% of users know what `DNS` means.”
 
+> “What could have taken 3 minutes took a lot longer because [people] had to read so many things.”
+
+> “The biggest challenge will be preventing the backlash of folks uncomfortable with change. Be prepared to overcommunicate.”
+
 > “I’m not afraid of the proliferation of .gov domains. SEO will take care of the cream rising to the top.”
 
-> “There should be content to help the registration experience.”
+## Needs and expectations
 
-## Needs
-
-* Help users understand Dotgov.gov’s role in getting a site set up
-
-## Expectations
-
-* The process should be easier for people than it is today. Program managers are requesting domains, not technical people.
-* Be prepared with a communications plan and outreach. Users do not want to be surprised with big changes.
-* 
+* Most people requesting domains are not technical.
+* Make the site easy to use and easy to read.
+* Help users better understand the registration process.
+* Bring people along in the process with a clear roadmap and communication plan. Users do not want to be surprised with changes.
 
 ## Opportunities
 
