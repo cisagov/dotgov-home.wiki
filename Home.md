@@ -6,4 +6,4 @@ Welcome! This wiki is home to design and planning documentation for the [dotgov.
 
 ## Approach
 
-Our initial goal is to give the site a solid foundation in code and content that the DotGov team can build on in the future. We are focused on making the content accessible, and working with OGP to review and approve any changes to it. Any user flows that require an account (including registering and managing domains) are out of scope right now.
+Our initial goal is to give the site a solid foundation in code and content that the DotGov team can build on in the future. We are focused on making the content accessible, and working with OGP to review and approve any changes to it. Any user flows that require an account (including registering and managing domains) are out of scope right now. See the [[Approach]] page for more details.
