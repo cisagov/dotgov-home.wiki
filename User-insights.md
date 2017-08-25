@@ -21,5 +21,7 @@ _Working draft of assumptions and insights about this project from our interview
 
 ## Opportunities
 
-* 
+* Explore sending users private data about their domains
+* Establish recommendations about usage of subdomains, microsites, etc.
+* Clarify domain naming rules
 * Consider doing some early validation of domains to reduce errors in the certificate process
