@@ -2,6 +2,8 @@ _Working draft of assumptions and insights about this project from our interview
 
 ## Key quotes
 
+> “I never got a confirmation of my renewal. I was looking for my profile or transaction history but none was available. Which domains did I renew? Which ones did I let go?”
+
 > “It’s all an undocumented process... I don’t care if there’s 30 checkboxes to do, but it’s just not clear what to do.”
 
 > “I can’t point people to a very specific place. Some of the pages are very long. There’s no way to point someone to a specific question.”
