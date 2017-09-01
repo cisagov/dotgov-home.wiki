@@ -1,7 +1,7 @@
 ### Website
 
 * [[Research plan]]
-* [[Approach]]
+* [[Redesign approach]]
 * [[Stakeholder insights]]
 * [[User insights]]
 
