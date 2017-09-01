@@ -51,3 +51,8 @@ _Needs:_
 * Clear documentation and tools
 * Automated scanning and report generation
 * Accessible contact information for DotGov
+
+## Artifacts
+![Users and stakeholders 1](https://github.com/GSA/dotgov-home/blob/wiki-images/wiki/Dotgov%20Data%20scanning%20and%20distribution%20discovery%20update.png)
+
+![Users and stakeholders 2](https://github.com/GSA/dotgov-home/blob/wiki-images/wiki/Dotgov%20Data%20scanning%20and%20distribution%20discovery%20update%20(1).png)
