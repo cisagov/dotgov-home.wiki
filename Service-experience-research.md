@@ -34,5 +34,7 @@ We synthesized our research learnings into a journey map. The journey map identi
 
 ### Links to synthesis:
 [Week 1 synthesis](https://docs.google.com/presentation/d/1qN4GgiibghC1wMWcyLRJaTFD92hToqhiKGzZ2c6I2Bg/edit#slide=id.g24d5c921cd_0_752)
+
 [Week 2 synthesis](https://docs.google.com/presentation/d/1Xfia0z_vm5lkit2PKlwekW4wLqxHRYbmPlrcsRGElXI/edit#slide=id.g2503bed9a4_1_1)
 
+[Discovery synthesis](https://docs.google.com/document/d/1ui-9NKeklFDf_6MPLvSZ90Wj7VplR1nQlMNGCf1e0l8/edit)
