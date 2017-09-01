@@ -5,4 +5,6 @@
 * [[Stakeholder insights]]
 * [[User insights]]
 
-### Scans
+### Security and scanning
+
+* [[Service opportunities to explore]]
