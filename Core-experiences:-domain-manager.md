@@ -25,7 +25,7 @@ _Features:_
 * Link to resources / next steps
 * Understanding of system status
 
-**Learning** John and Anel are proactively alerted to changes in security and compliance practices for Dotgov domains. John easily navigates from alerts to resources, such as, on-demand scans, that help him grow his security skills and knowledge and make necessary updates. When he has trouble addressing problems, he reaches out to the Dotgov community forum for help.
+**Learning** John and Anel are alerted to changes in policies and best practices for Dotgov domains. John navigates from alerts to resources, such as, on-demand scans, that help him grow his security skills and knowledge. When he has trouble addressing problems, he reaches out to the Dotgov community forum for help.
 
 _Features:_
 * Proactive security alerts / best practice
