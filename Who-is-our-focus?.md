@@ -13,7 +13,7 @@ _Needs:_
 * Custom report generation
 * Ability to share reports and results
 
-## Domain Administrators
+## Domain managers
 _Objective:_
 It is my responsibility to set up and maintain secure and complaints domains and respond to changing requirements. This group includes individuals engineering and administering domains.
 
