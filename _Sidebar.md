@@ -7,6 +7,7 @@
 
 ### Security and scanning
 
-* [[Core experience: domain manager]]
-* [[Service opportunities to explore]]
+* [[Service experience research]]
 * [[Who is our focus?]]
+* [[Core experiences: domain manager]]
+* [[Service opportunities to explore]]
