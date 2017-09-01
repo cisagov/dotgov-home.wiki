@@ -4,6 +4,13 @@
 * Uncover what security and compliance reports and information are valuable and how the should be accessible to consumers.
 * Identify future opportunities for Dotgov initiatives.
 
+## Journey map:
+We synthesized our research learnings into a journey map. The journey map identifies key moments of the experience from the user’s perspective. It enables us to better understand how processes and touch points fit together to create the end-to-end experience and highlights opportunity areas for us to explore in the next phase of this project.
+
+![Journey map](https://github.com/GSA/dotgov-home/blob/wiki-images/wiki/Dotgov%20Data%20scanning%20and%20distribution%20discovery.png)
+## Security and compliance ecosystem:
+[Image]
+
 ## Stakeholder and user insights and quotes:
 **The federal security and compliance ecosystem is complex and decentralized. Dotgov has an opportunity to engage the federal, state, and local communities by providing access to resources and information, increasing knowledge and improving compliance across government.**
 > “There is no shared understanding of what acceptable risk is across the government.”
@@ -30,10 +37,3 @@ https://docs.google.com/presentation/d/1qN4GgiibghC1wMWcyLRJaTFD92hToqhiKGzZ2c6I
 https://docs.google.com/presentation/d/1Xfia0z_vm5lkit2PKlwekW4wLqxHRYbmPlrcsRGElXI/edit#slide=id.g2503bed9a4_1_1
 https://docs.google.com/document/d/1btuFujSOnDsiZYte6AOEYzJJfHGugLf9CjSxxNkpt2o/edit?ts=59a700f9#
 
-## Journey map:
-We synthesized our research learnings into a journey map. The journey map identifies key moments of the experience from the user’s perspective. It enables us to better understand how processes and touch points fit together to create the end-to-end experience and highlights opportunity areas for us to explore in the next phase of this project.
-
-[Journey map](https://github.com/GSA/dotgov-home/blob/wiki-images/wiki/Dotgov%20Data%20scanning%20and%20distribution%20discovery.png)
-
-## Security and compliance ecosystem:
-[Image]
