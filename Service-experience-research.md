@@ -31,8 +31,9 @@ https://docs.google.com/presentation/d/1Xfia0z_vm5lkit2PKlwekW4wLqxHRYbmPlrcsRGE
 https://docs.google.com/document/d/1btuFujSOnDsiZYte6AOEYzJJfHGugLf9CjSxxNkpt2o/edit?ts=59a700f9#
 
 ## Journey map:
-We synthesized our research learnings into a journey map. The journey map identifies key moments of the experience from the user’s perspective. It enables us to better understand how processes and touch points fit together to create the end-to-end experience and highlights opportunity areas for us to explore in the next phase of this project. 
-[Image]
+We synthesized our research learnings into a journey map. The journey map identifies key moments of the experience from the user’s perspective. It enables us to better understand how processes and touch points fit together to create the end-to-end experience and highlights opportunity areas for us to explore in the next phase of this project.
+
+[Journey map](https://github.com/GSA/dotgov-home/blob/wiki-images/wiki/Dotgov%20Data%20scanning%20and%20distribution%20discovery.png)
 
 ## Security and compliance ecosystem:
 [Image]
