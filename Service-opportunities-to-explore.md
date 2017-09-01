@@ -21,7 +21,7 @@ Federal security and compliance is decentralized. Dotgov should promote facilita
 
 Focus on T shaped product design and development. (TK)
 
-Better understand needs an opportunities around:
+Conducted research, create design prototypes, and iteratively refine solutions to meet the needs of users, stakeholders, and the Dotgov program for:
 * Account creation and management
 * "Usable security" and reports
 * Contact info for .gov domain owners and Dotgov
