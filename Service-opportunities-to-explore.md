@@ -1,3 +1,5 @@
+## Opportunities
+
 ### Provide a definitive registry
 Agencies and external researchers want a way to access an up-to-date list of .gov domains and subdomains.
 Ability to contact domain owners Agencies want to easily reach out to domain owners when potential problems are detected.
@@ -13,3 +15,14 @@ Dotgov is in a unique position to engage and empower federal, state, and local u
 
 ### Facilitate collaboration between security and compliance entities 
 Federal security and compliance is decentralized. Dotgov should promote facilitation between agencies and leverage the work and resources of others.
+
+
+## Recommended next steps
+
+Focus on T shaped product design and development. (TK)
+
+Better understand needs an opportunities around:
+* Account creation and management
+* "Usable security" and reports
+* Contact info for .gov domain owners and Dotgov
+* Dynamic, definitive registry
