@@ -12,6 +12,8 @@ _Working draft of assumptions and insights about this project from our interview
 
 > “I seriously just want step 1, step 2, step 3. I would expect policies and guidelines to be woven in. I wouldn’t want to have to go here and figure out when to care about that within those steps.”
 
+> “Other TLDs have an interesting thing: Dealing with DNS servers. .DK allows registering of nameservers in addition to domains. So you need to have a nameserver to set up a domain. So you have up front a technical contact for domain server if you run into issues. These DNS name server are contacts are inherently technical. Prevents a lot of the typos, provides early validation of correct configuration. Small cost, big returns.”
+
 ## Needs and expectations
 
 * Give users a clear outline or checklist for the registration process
