@@ -9,5 +9,5 @@
 
 * [[Service experience research]]
 * [[Who is our focus?]]
-* [[Core experiences: domain manager]]
+* [[Core experience ideas: domain manager]]
 * [[Service opportunities to explore]]
