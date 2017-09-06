@@ -26,4 +26,4 @@ _Working draft of assumptions and insights about this project from our interview
 * Explore sending users private data about their domains
 * Establish recommendations about usage of subdomains, microsites, etc.
 * Clarify domain naming rules
-* Consider doing some early validation of domains to reduce errors in the certificate process
+* Consider doing some early validation of domains to reduce errors in the certificate process (see quote above about .DK domains)
