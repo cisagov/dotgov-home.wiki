@@ -27,4 +27,3 @@ _Working draft of assumptions and insights about this project from our interview
 
 * Make Dotgov.gov an entry point into other TTS resources about making effective .gov websites
 * Help people meet web and policy standards from the start
-* Create a DNS redirect of nonexisting domains to other TTS resources
