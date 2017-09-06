@@ -1,3 +1,5 @@
+## (The below are **concepts** and potential ideas, not project plans.)
+
 **John, a developer, and Anel, a project manager, are working together to launch a new subdomain for the city of San Francisco.** 
 
 # Core experiences:
