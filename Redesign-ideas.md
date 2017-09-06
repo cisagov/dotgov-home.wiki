@@ -1,4 +1,4 @@
-## (The below are **concepts** and potential ideas, not project plans.)
+_These are **concepts** and **potential ideas**, not project plans._
 
 ## Phase 0
 
@@ -21,3 +21,4 @@
 * Establish recommendations about usage of subdomains, microsites, etc.
 * Connect dotgov.gov to other offerings and best practices (e.g., analytics, Web Design Standards, accessibility guide, plain language, usa.gov, etc.)
 * Explore sending users private data about their domains
+* Explore .gov nameservers as a potential early validation point (see [[User insight]] about .DK domains)
